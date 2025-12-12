@@ -40,7 +40,9 @@ Now lets talk about how to make them work.
 	iterative_compression() {
 		local LOOP="<full path of iterative loop script>"
 		"$LOOP" "$1"
-	} 
+	}
+6) Install mutt and configure muttrc file for sending message (optional)
+	sudo apt-get install mutt
 -------------------------------------------------------------------------------------
 After all steps done you can call "loop" scripts from command line like this.
 	batch_compression DIRECTORY_WITH_FILES 90
